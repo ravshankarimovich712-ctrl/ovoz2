@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>26-Maktab: Yil O'qituvchisi 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: {
+                            500: '#4169E1',
+                            600: '#3A5FCD'
+                        },
+                        gold: {
+                            500: '#FFD700'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header Component -->
+    <custom-header></custom-header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="mb-12 text-center">
+            <h2 class="text-3xl font-bold text-royal-600 mb-4">26-Maktab Yil O'qituvchisi Tanlovi</h2>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+                Maktabimizning eng yaxshi o'qituvchilarini tanlash uchun ovoz bering. Har bir o'qituvchimiz o'z sohasida yetakchi mutaxassislardir. Faqat bitta o'qituvchiga ovoz bera olasiz!
+            </p>
+        </section>
+
+        <!-- Voting Section -->
+        <section class="mb-16">
+            <h3 class="text-2xl font-semibold text-royal-600 mb-6 border-b-2 border-gold-500 pb-2">O'qituvchilar</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="teachers-grid">
+                <!-- Teachers will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="mb-16">
+            <h3 class="text-2xl font-semibold text-royal-600 mb-6 border-b-2 border-gold-500 pb-2">Ovozlar statistikasi</h3>
+            <div id="results-container">
+                <!-- Results will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <custom-footer></custom-footer>
+
+    <!-- Web Components -->
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
